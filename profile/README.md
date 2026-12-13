@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Trapar-waves/website/main/public/logo-color.svg" width="96" alt="Trapar Waves logo" />
+  <img src="https://raw.githubusercontent.com/Trapar-waves/website/master/public/logo-color.svg" width="96" alt="Trapar Waves logo" />
 </p>
 
 <h1 align="center">Trapar Waves</h1>
