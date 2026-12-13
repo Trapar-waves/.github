@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/Trapar-waves/create-trapar-waves/discussions
+    about: Ask how to use a template, share what you built, or float an idea before filing an issue.
+  - name: Security report
+    url: https://github.com/Trapar-waves/.github/blob/main/SECURITY.md
+    about: Report a vulnerability privately by email — never in a public issue.

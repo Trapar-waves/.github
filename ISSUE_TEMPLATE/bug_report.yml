@@ -1,0 +1,80 @@
+name: Bug report
+description: Something is broken in a template, the CLI, or the website.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please fill in every field — a missing environment
+        or reproduction step usually means the issue has to be sent back.
+        Security issues go to admin@rikka.cc, never here.
+  - type: dropdown
+    id: repo
+    attributes:
+      label: Affected repository
+      options:
+        - react-tailwind
+        - react-mantine-tailwind
+        - react-tanstack
+        - react-antd-pro
+        - react-three-maplibre
+        - react-visgl-maplibre
+        - vue-tailwind
+        - cli-template
+        - llm-template
+        - Captain
+        - create-trapar-waves
+        - website
+        - something else in the organization
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Package version, commit SHA, or release tag.
+      placeholder: 2.0.2
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node.js version, package manager and its version, browser if relevant.
+      placeholder: |
+        OS: Windows 11 24H2
+        Node: 24.4.0
+        pnpm: 10.12.1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact commands or clicks, in order.
+      placeholder: |
+        1. pnpm create trapar-waves
+        2. choose react-tailwind
+        3. pnpm install && pnpm dev
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Error output, stack trace, or screenshot. Paste text instead of describing it.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Related issues, workarounds you tried, scope of the impact.
+    validations:
+      required: false

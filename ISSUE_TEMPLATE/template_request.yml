@@ -1,0 +1,50 @@
+name: Template request
+description: Propose a new Trapar Waves template.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Proposals are judged on whether the stack can be covered by an existing
+        template and whether the template can keep up with upstream releases.
+  - type: input
+    id: name
+    attributes:
+      label: Proposed template name
+      description: Lowercase, hyphenated, e.g. `react-solid-tailwind`.
+      placeholder: react-solid-tailwind
+    validations:
+      required: true
+  - type: textarea
+    id: stack
+    attributes:
+      label: Stack
+      description: Framework, styling, state/data layer, build tool, test runner.
+      placeholder: |
+        Framework: Solid
+        Styling: Tailwind CSS 4
+        Build: Rsbuild
+        Tests: Vitest
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Use case
+      description: Who starts a project from this, and what do they build with it?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Existing templates considered
+      description: Why an existing template does not fit.
+    validations:
+      required: false
+  - type: checkboxes
+    id: maintenance
+    attributes:
+      label: Maintenance
+      options:
+        - label: I can help maintain this template (dependency updates, issues, reviews).
+          required: false
